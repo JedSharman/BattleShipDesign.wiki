@@ -1,1 +1,4 @@
-Welcome to the BattleShipDesign wiki!
+                                                         10 Player BattleShip
+
+Names
+Jed Sharman (7657226)
