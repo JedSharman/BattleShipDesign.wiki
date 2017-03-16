@@ -1,3 +1,5 @@
 10 Player BattleShip
-`</br>`Jed Sharman (7657226) '</br>'
+
+Jed Sharman (7657226)
+
 Michael Burkitt (100599359)
