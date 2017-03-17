@@ -16,7 +16,7 @@
 - "Hit/Fire" button
 - Possible tray on the side
 
-## Audio
+# Audio
 
 ### Opening
 - Possible opening screen music.
