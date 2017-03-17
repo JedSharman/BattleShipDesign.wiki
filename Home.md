@@ -1,4 +1,4 @@
-10 Player BattleShip
+BattleShip
 
 Jed Sharman (7657226)
 
