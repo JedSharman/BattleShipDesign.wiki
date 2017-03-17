@@ -1,3 +1,2 @@
+# Battleship
 ## Team 3
-
-# BattleShip
