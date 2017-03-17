@@ -9,7 +9,8 @@
 > Decide on a point to target and click on the position you want to shoot at.
 
 ### If the shot hits
-* The ship is marked with a hit marker on the spot it was hit. If the ship is completely marked, the ship is sunk.
+* The ship is marked with a hit marker on the spot it was hit.
+* If the ship is completely marked, the ship is sunk.
 
 ### If a shot misses
 * The spot is marked with a miss marker.
