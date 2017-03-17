@@ -9,7 +9,7 @@
 
 # Gameplay
 ## Making a shot
-> Decide on a point to target and click on the position you want to shoot at.
+> On your turn, decide on a point to target and click on the position you want to shoot at.
 
 ### If the shot hits
 * The ship is marked with a hit marker on the spot it was hit.
