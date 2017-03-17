@@ -14,7 +14,7 @@
     5. Destroyer (3 length)
 - Pegs (red for hits, white for misses)
 - "Hit/Fire" button
-- Possible tray on the side
+- Possible tray on the side (navy blue, grey, bit of red)
 
 # Audio
 
