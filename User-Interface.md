@@ -1,7 +1,7 @@
 # User Interface
 ## Main Menu
 ### User Interaction 
-* 
+* User has button to choose what they want to do e.g. start game, options, exit
 ***
 ## In-Game
 ### Design
