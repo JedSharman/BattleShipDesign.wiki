@@ -1,4 +1,4 @@
-H3 Team Members
+### Team Members
 * Jed Sharman (7657226)
 * Michael Burkitt (100599359)
 * Timothy Sandel (101097016)
