@@ -23,4 +23,8 @@ The Platform:
 
 Visual Style:
 
-     Pi
+     Theme:
+
+          Gritty realism. Dark greys, dark reds and browns intersect by bright vivid blues.
+
+          Using a 1940's aesthetic  
