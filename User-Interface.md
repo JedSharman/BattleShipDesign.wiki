@@ -9,6 +9,7 @@
 * Intractable buttons and Grid
 ### Interface
 > The interface will be an overview of a 2D overview of the battlefield which can be switched depending who's turn it is.
+
 During the Users turn it will show the enemies side with the current Hits and Misses displayed on the Grid plus giving the user a option to switch sides to view their battlefield which will show where the users battleships are located and where the enemy has hit and missed.
 
 During the Enemies turn the user will have  locked view of their battlefield to view where the enemy fires. Once the turn is completed the view will switch back for the user to see the enemies side again
