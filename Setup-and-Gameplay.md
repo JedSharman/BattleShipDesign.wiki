@@ -1,3 +1,6 @@
+# Objective
+> The aim of the game is to sink all of your opponent's ships before they sink all of yours.
+
 # Setup
 ## Placing ships
 * Ships can be placed horizontally or vertically, and cannot be placed diagonally.
