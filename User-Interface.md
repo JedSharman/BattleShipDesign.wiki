@@ -16,9 +16,10 @@ During the Enemies turn the user will have  locked view of their battlefield to 
 ### User Interaction 
 Set-Up
 * User chooses their ship from a selection by clicking on it and then clicking on the square they wish to place it and once placed the user can right click on the ship to rotate it
+
 During Game
-*Player clicks on the square they wish to fire
-*A Option to Change Users view to view either the enemy or their side
+* Player clicks on the square they wish to fire
+* A Option to Change Users view to view either the enemy or their side
 ***
 
 ## Options
