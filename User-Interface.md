@@ -1,11 +1,7 @@
 # User Interface
 ## Main Menu
-### Design
-The main menu will have a basic design displaying a basic background image of a battleship or a single colour. The background will be basic since some images may conflict with
-### Interface
-The main menu will display multiple
 ### User Interaction 
-
+* 
 ***
 ## In-Game
 ### Design
@@ -26,5 +22,5 @@ During Game
 ***
 
 ## Options
-Options will be a sub menu from the main menu which will give the user extra options for the game
+>Options will be a sub menu from the main menu which will give the user extra options for the game
 * Turn on and off Letters and Numbers around the Grid
