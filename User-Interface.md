@@ -6,10 +6,9 @@
 ## In-Game
 ### Design
 * 2D Grid
-* Intractable buttons
-* Option for numbers and letters around the side
+* Intractable buttons and Grid
 ### Interface
-The interface will be an overview of a 2D overview of the battlefield which can be switched depending who's turn it is.
+> The interface will be an overview of a 2D overview of the battlefield which can be switched depending who's turn it is.
 During the Users turn it will show the enemies side with the current Hits and Misses displayed on the Grid plus giving the user a option to switch sides to view their battlefield which will show where the users battleships are located and where the enemy has hit and missed.
 
 During the Enemies turn the user will have  locked view of their battlefield to view where the enemy fires. Once the turn is completed the view will switch back for the user to see the enemies side again
@@ -20,6 +19,9 @@ Set-Up
 During Game
 * Player clicks on the square they wish to fire
 * A Option to Change Users view to view either the enemy or their side
+
+After Game
+* Once the game has finished the User has to click on a button which will go back to the main menu
 ***
 
 ## Options
