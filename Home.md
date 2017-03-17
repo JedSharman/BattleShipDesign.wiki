@@ -1,6 +1,8 @@
 Team 3
 
-BattleShip
+# BattleShip
+
+***
 
 Jed Sharman (7657226)
 
