@@ -14,4 +14,13 @@ Steps of engagement:
 
 
 The Platform:
-     Our initial proposal is for a basic application running on generic personal computers. 
+
+     Our initial proposal is for a basic application running on generic personal computers. This platform has more lenient
+     storage and processing capabilities not requiring us to make the game super optimal and hence reducing the overall 
+     work load. 
+
+     This also makes our game more easily accessible openly distributable increasing our reach.
+
+Visual Style:
+
+     Pi
