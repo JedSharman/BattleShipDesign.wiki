@@ -1,4 +1,4 @@
-# Images (pixelated gritty iron theme!!!!)
+# Images (pixelated gritty iron theme!!!!) .bmp preferred
 
 ### Opening
 - Opening screen background
@@ -16,7 +16,7 @@
 - "Hit/Fire" button
 - Possible tray on the side (navy blue, grey, bit of red)
 
-# Audio
+# Audio .mp3 preferred
 
 ### Opening
 - Possible opening screen music.
