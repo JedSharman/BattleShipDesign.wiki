@@ -1,4 +1,4 @@
-## Images (pixelated gritty iron theme!!!!)
+# Images (pixelated gritty iron theme!!!!)
 
 ### Opening
 - Opening screen background
