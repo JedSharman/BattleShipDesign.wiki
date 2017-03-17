@@ -1,5 +1,6 @@
 BattleShip is a simple game based on two opposing factions engaged in naval warfare, at the beginning of the game the two faction commanders deploy their respective fleets and prepare to engage the enemy. 
 
+
 Steps of engagement:
 
      1. Commander with the initiative chooses a location on the enemies board to bombard.
@@ -21,10 +22,17 @@ The Platform:
 
      This also makes our game more easily accessible openly distributable increasing our reach.
 
+
 Visual Style:
 
-     Theme:
+     Gritty realism. Dark greys, dark reds and browns intersect by bright vivid blues.
 
-          Gritty realism. Dark greys, dark reds and browns intersect by bright vivid blues.
+     Using a 1940's aesthetic, assets should incorporate wood and steel in their designs.
 
-          Using a 1940's aesthetic  
+     Menus will incorporate basic user interface backdrops.
+
+
+Audio Style:
+
+     Gritty realism. Isolating sounds which create an atmosphere of separation and loneliness punctuated periodically by
+     loud booms from shots being fired/landing and the splash of waves breaking on your ships. 
